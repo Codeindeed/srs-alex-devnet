@@ -1,0 +1,6 @@
+node_modules/
+# devnet secret keys: never commit
+wallet.json
+multisig-state.json
+*.json.bak
+.DS_Store
